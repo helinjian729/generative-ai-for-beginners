@@ -2,9 +2,13 @@
 	"name": "generative-ai-for-beginners",
 	"version": "1.0.0",
 	"description": "Generative AI for Beginners - A Curriculum",
-	"main": "index.js",
+	"main": "server.js",
 	"scripts": {
+		"start": "node server.js",
 		"convert": "node_modules/.bin/docsify-to-pdf"
+	},
+	"engines": {
+		"node": ">=18.0.0"
 	},
 	"repository": {
 		"type": "git",
